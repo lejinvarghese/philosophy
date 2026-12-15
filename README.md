@@ -60,7 +60,7 @@ The comparison figure includes every doctrine axis and every scored core meme,
 including economic commitments; the difference figure sorts all of them by
 absolute gap.
 
-![Seaborn model profile comparison](https://raw.githubusercontent.com/lejinvarghese/philosophy/main/figures/model_profile_comparison.png)
+[![Seaborn model profile comparison](https://raw.githubusercontent.com/lejinvarghese/philosophy/main/figures/model_profile_comparison.png?v=3e3a7ed)](https://github.com/lejinvarghese/philosophy/blob/main/figures/model_profile_comparison.png)
 
 The third panel sorts dimensions by the absolute Codex-minus-Claude difference
 and shows which model scored higher. The standalone difference figure is also
