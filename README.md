@@ -56,6 +56,9 @@ The full rationale is in
 Scores are ordinal analyst annotations on a 0–5 scale. The rubric-derived
 comparison shows very similar decision policies: Codex is higher mainly on
 welfare, open knowledge, sufficiency, and residual conditional acceleration.
+The comparison figure includes every doctrine axis and every scored core meme,
+including economic commitments; the difference figure sorts all of them by
+absolute gap.
 
 ![Seaborn model profile comparison](figures/model_profile_comparison.png)
 

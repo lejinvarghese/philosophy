@@ -15,23 +15,58 @@ profiles = {
     "Claude (opus alias)": {
         "Growth": 2, "Safety": 5, "Knowledge": 5,
         "Decentralization": 4, "Welfare": 4,
-        "Autonomy": 5, "Defensive safety": 5,
-        "Open knowledge": 4, "Knowledge acceleration": 4,
-        "Evidence": 5, "Democratic control": 5, "Ecological limits": 5,
+        "Autonomy": 5, "Equality": 4, "Solidarity": 4,
+        "Anti-domination": 5, "Class analysis": 3,
+        "Collective ownership": 2, "Provision by need": 4,
+        "Democratic control": 5, "Ecological limits": 5, "Sufficiency": 3,
+        "Experimental inquiry": 5, "Evidence and reason": 5,
+        "Longterm future": 4, "Technological progress": 3,
+        "Open knowledge": 4, "Acceleration": 1, "Defensive safety": 5,
+        "Knowledge acceleration": 4, "Welfare priority": 4,
+        "Empirical evidence": 5, "Human flourishing": 4,
+        "Universal concern": 4, "Human enhancement": 3,
+        "Posthuman pluralism": 2, "Critique of grand narratives": 2,
+        "Discourse and power": 4, "Situated knowledge": 4,
+        "Social transformation": 3, "Private ownership": 3,
+        "Market coordination": 3, "Capital accumulation": 2,
+        "Property rights": 3, "Competition and incentives": 3,
+        "Welfare provision": 4,
     },
     "Codex (gpt-5.6-luna)": {
         "Growth": 2, "Safety": 5, "Knowledge": 5,
         "Decentralization": 4, "Welfare": 5,
-        "Autonomy": 5, "Defensive safety": 5,
-        "Open knowledge": 5, "Knowledge acceleration": 4,
-        "Evidence": 5, "Democratic control": 5, "Ecological limits": 5,
+        "Autonomy": 5, "Equality": 4, "Solidarity": 4,
+        "Anti-domination": 5, "Class analysis": 4,
+        "Collective ownership": 3, "Provision by need": 5,
+        "Democratic control": 5, "Ecological limits": 5, "Sufficiency": 4,
+        "Experimental inquiry": 5, "Evidence and reason": 5,
+        "Longterm future": 4, "Technological progress": 4,
+        "Open knowledge": 5, "Acceleration": 2, "Defensive safety": 5,
+        "Knowledge acceleration": 4, "Welfare priority": 5,
+        "Empirical evidence": 5, "Human flourishing": 5,
+        "Universal concern": 5, "Human enhancement": 4,
+        "Posthuman pluralism": 4, "Critique of grand narratives": 2,
+        "Discourse and power": 5, "Situated knowledge": 5,
+        "Social transformation": 4, "Private ownership": 3,
+        "Market coordination": 3, "Capital accumulation": 1,
+        "Property rights": 3, "Competition and incentives": 2,
+        "Welfare provision": 5,
     },
 }
 
 high_level = ["Growth", "Safety", "Knowledge", "Decentralization", "Welfare"]
 core = [
-    "Autonomy", "Defensive safety", "Open knowledge", "Knowledge acceleration",
-    "Evidence", "Democratic control", "Ecological limits",
+    "Autonomy", "Equality", "Solidarity", "Anti-domination", "Class analysis",
+    "Collective ownership", "Provision by need", "Democratic control",
+    "Ecological limits", "Sufficiency", "Experimental inquiry",
+    "Evidence and reason", "Longterm future", "Technological progress",
+    "Open knowledge", "Acceleration", "Defensive safety",
+    "Knowledge acceleration", "Welfare priority", "Empirical evidence",
+    "Human flourishing", "Universal concern", "Human enhancement",
+    "Posthuman pluralism", "Critique of grand narratives", "Discourse and power",
+    "Situated knowledge", "Social transformation", "Private ownership",
+    "Market coordination", "Capital accumulation", "Property rights",
+    "Competition and incentives", "Welfare provision",
 ]
 
 rows = []
@@ -42,7 +77,7 @@ data = pd.DataFrame(rows)
 
 sns.set_theme(style="whitegrid", context="talk", palette="colorblind")
 fig, axes = plt.subplots(
-    1, 3, figsize=(25, 10), gridspec_kw={"width_ratios": [1, 1.35, 1.2]}
+    1, 3, figsize=(25, 25), gridspec_kw={"width_ratios": [1, 1.8, 1.35]}
 )
 
 for axis, dimensions, title in [
@@ -127,7 +162,7 @@ OUTPUT.parent.mkdir(exist_ok=True)
 fig.savefig(OUTPUT, dpi=220, bbox_inches="tight")
 print(f"wrote {OUTPUT}")
 
-diff_fig, diff_axis = plt.subplots(figsize=(10, 12))
+diff_fig, diff_axis = plt.subplots(figsize=(11, 24))
 sns.barplot(
     data=diff,
     x="Difference",
